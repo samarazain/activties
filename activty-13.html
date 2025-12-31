@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Question 2: Constructor Function
+
+function Employee(id, name, position, salary) {
+  this.id = id;
+  this.name = name;
+  this.position = position;
+  this.salary = salary;
+}
+
+// Creating employee objects
+const emp1 = new Employee(1, "Mohamed", "Manager", 1200);
+const emp2 = new Employee(2, "Fatima", "Accountant", 900);
+const emp3 = new Employee(3, "Abdi", "Developer", 1500);
+
+// Display employee information
+console.log("Employee 1:", emp1);
+console.log("Employee 2:", emp2);
+console.log("Employee 3:", emp3);
+
+    </script>
+</body>
+</html>
